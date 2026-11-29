@@ -19,7 +19,7 @@ group :development, :test do
   gem "brakeman", require: false
   gem "bundler-audit", require: false
   gem "rubocop-rails-omakase", require: false
-  gem "flog", "~> 4.9", require: false
+  gem "flog", "~> 4.10", require: false
 end
 
 group :test do

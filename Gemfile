@@ -21,7 +21,7 @@ group :development, :test do
   gem "rubocop-rails-omakase", require: false
   gem "flog", "~> 4.10", require: false
   # prism 2.0.0と2.1.0のRubyParserは、マルチバイト文字のコメントがあるとflogで落ちる（ruby/prism#4476）。
-  gem "prism", ">= 1.9", "!= 2.0.0", "!= 2.1.0", require: false
+  gem "prism", ">= 1.9", "!= 2.0.0", require: false
 end
 
 group :test do
